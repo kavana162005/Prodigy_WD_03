@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodigy Task 03 | Space Grid Tic-Tac-Toe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+
+    <div class="main-wrapper">
+        <div class="brand-tag">PRODIGY <span>PHASE 03</span></div>
+        <h1 class="title">NEURAL<span>GRID</span></h1>
+        
+        <div class="game-info">
+            <div class="player-box x-turn active" id="playerX">PLAYER X</div>
+            <div class="player-box o-turn" id="playerO">PLAYER O</div>
+        </div>
+
+        <div class="board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <div class="result-overlay" id="resultOverlay">
+            <h2 id="winnerText">X WINS!</h2>
+            <button class="restart-btn" onclick="resetGame()">PLAY AGAIN</button>
+        </div>
+        
+        <button class="reset-ui-btn" onclick="resetGame()">RESET GRID</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
